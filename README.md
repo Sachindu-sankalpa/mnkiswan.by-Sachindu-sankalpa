@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="public/assets/art/logo-wide.png" alt="MNKISWAN Meadow" width="560">
+  <img src="public/assets/art/logo-wide.png" alt="MNKISWAN Meadow By Sachindu-sankalpa-" width="560">
 </p>
 
 <p align="center"><b>A cosy 3D farming game, right in your browser.</b><br>
@@ -15,7 +15,7 @@ English &amp; Polski</p>
 
 ## Two ways to play
 
-- **In your browser (GitHub Pages):** open **[mnkiswan.github.io/mnkiswan-meadow](https://mnkiswan.github.io/mnkiswan-meadow/)**.
+- **In your browser (GitHub Pages):** open **[mnkiswan.by.achindu-sankalpa.github.io/mnkiswan-meadow](https://mnkiswan.by.achindu-sankalpa.github.io/mnkiswan-meadow/)**.
   No account and no download. The whole farm, rules engine included, runs on your device and is saved in your
   browser (IndexedDB), so it is waiting for you next time on the same browser. This edition is for one player per
   browser. Clearing the site's data deletes the farm.
@@ -109,7 +109,7 @@ node tools/econ-sim.mjs --checks  # the economy's pacing and balance checks
 ## Credits
 
 - **MNKISWAN Meadow** by [MNKISWAN Studio](https://mnkiswan.com/), a two-person studio in India and Poland.
-- Built on the open-source game [Harvest Hollow](https://github.com/KrasimirKralev/harvest-hollow) by Krasimir Kralev
+- Built on the open-source game [Harvest Hollow](https://github.com/Sachindusankalpa/harvest-hollow) by Krasimir Kralev
   (MIT licence). Its design documents are kept in [`docs/`](docs).
 - 3D models: [Quaternius](https://quaternius.com), [Kenney](https://kenney.nl) and
   [vertexcat](https://vertexcat.itch.io) (CC0). The packs are listed in
