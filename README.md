@@ -15,7 +15,7 @@ English &amp; Polski</p>
 
 ## Two ways to play
 
-- **In your browser (GitHub Pages):** open **[mnkiswan.by.achindu-sankalpa.github.io/mnkiswan-meadow](https://mnkiswan.by.achindu-sankalpa.github.io/mnkiswan-meadow/)**.
+- **In your browser (GitHub Pages):** open **[mnkiswan.by.achindu-sankalpa.github.io/mnkiswan-meadow](https://mnkiswan.sachindu-sankalpa.github.io/mnkiswan-meadow/)**.
   No account and no download. The whole farm, rules engine included, runs on your device and is saved in your
   browser (IndexedDB), so it is waiting for you next time on the same browser. This edition is for one player per
   browser. Clearing the site's data deletes the farm.
